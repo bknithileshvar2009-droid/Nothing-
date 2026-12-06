@@ -1,0 +1,6 @@
+{
+  "name": "AIR MOTION",
+  "description": "Touchless AI-powered air gesture control system using real-time local webcam hand tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
